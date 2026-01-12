@@ -394,3 +394,150 @@ nav a {
             color: white;
             margin-bottom: 20px;
         }
+        #contact {
+        background-color:#161629;
+            color:rgb(255, 255, 255);
+            padding-bottom: 50px;
+        }
+  .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(23, 18, 33, 0.08);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            padding: 50px;
+            border: 1px solid rgba(139, 92, 246, 0.3);
+        }
+
+        .form-group {
+            margin-bottom: 30px;
+        }
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 18px;
+            background: rgba(139, 92, 246, 0.05);
+            border: 2px solid rgba(139, 92, 246, 0.3);
+            border-radius: 12px;
+            color: white;
+            font-size: 16px;
+            font-family: 'Space Grotesk', sans-serif;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: gold;
+            box-shadow: 0 0 25px rgba(245, 158, 11, 0.3);
+            background: rgba(245, 158, 11, 0.05);
+        }
+.for-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: rgb(254, 252, 252);
+            opacity: 0.7;
+        }
+
+        .launch-btn {
+            font-family: 'Rajdhani', sans-serif;
+            background: linear-gradient(135deg, gold, violet);
+            color: black;
+            padding: 18px 45px;
+            border: none;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            width: 98%;
+        }
+        footer {
+            background: rgba(15, 15, 35, 0.95);
+            border-top: 1px solid rgba(139, 92, 246, 0.3);
+            padding: 60px 50px 40px;
+            padding-top: 120px;
+            position: relative;
+            z-index: 2;
+            color:white;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h3 {
+            font-family: 'Orbitron', sans-serif;
+            color: gold;
+            margin-bottom: 25px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-section a {
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .footer-section a:hover {
+            color: white;
+            transform: translateX(8px);
+            display: inline-block;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .social-links a {
+            width: 45px;
+            height: 45px;
+            border: 2px solid goldenrod;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: violet;
+            transform: translateY(-5px) rotate(360deg);
+            box-shadow: 0 15px 30px rgba(139, 92, 246, 0.4);
+        }
+
+        .footer-bottom {
+            font-family: 'Space Grotesk', sans-serif;
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid rgba(139, 92, 246, 0.2);
+            color: white;
+            font-size: 0.95rem;
+            letter-spacing: 1px;
+        }
+		.footer-bottom a {
+			color: white;
+			text-decoration: none;
+		}
